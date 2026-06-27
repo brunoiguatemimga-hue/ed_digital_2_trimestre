@@ -1,0 +1,9 @@
+ CREATE DATABASE nutrigestor1bda;
+ \c nutrigestor1bda;
+ CREATE TABLE aluno (
+    id_aluno SERIAL PRIMARY KEY,
+    nome_aluno VARCHAR(50) NOT NULL,
+    data_nascimento DATE,
+    data_matricula DATE NOT NULL,
+    serie VARCHAR(5) NOT NULL
+);
